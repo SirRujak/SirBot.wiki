@@ -20,6 +20,8 @@ The basic syntax for adding a command begins with the word addcom. From there th
 * \[\[channel\]\], \[channel\], @channel@, CHANNEL
 * \[\[bot\]\], \[bot\], @bot@, BOTNAME
 * \[\[remainder\]\], \[remainder\], @remainder@, REMAINDER
+* \[\[tempval\]\], \[tempval\], @tempval@, TEMPVAL
+* \[\[username\]\], \[username\], @username@, USERNAME
 
 ## Editing Commands
 ### Not yet implemented!
