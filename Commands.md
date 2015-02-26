@@ -28,4 +28,4 @@ The basic syntax for adding a command begins with the word addcom. From there th
 
 ## Deleting Commands
 For deleting commands the format is as follows:
-* delcom -cmd:COMMAND NAME
+* delcom -cmd:COMMAND VALUE
